@@ -236,3 +236,21 @@ License - see the [LICENSE](https://github.com/crossterm-rs/crossterm/blob/maste
 
 [s6]: https://tokei.rs/b1/github/crossterm-rs/crossterm?category=code
 [s7]: https://travis-ci.org/crossterm-rs/crossterm.svg?branch=master
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- CY terminal interface / CLI integration sector mapping: **UNMAPPED** — no authoritative component-specific CY sector page was verified.
+- Remediation owner: SYMBIOTYC CY platform documentation
+- Remediation: document the CY-specific terminal integration delta and identify its canonical sector page before marking this repository compliant.
+- Upstream library documentation: [crossterm upstream](https://github.com/crossterm-rs/crossterm)
+
+### Ownership
+- SYMBIOTYC-specific terminal integration changes: this repository
+- Public platform contracts: SYMBIOTYC/CLOUD
+- Related CY integrations: SYMBIOTYC CY platform repositories
+- Cross-project inventory: SYMBIOTYC/Ecosystem-Registry
